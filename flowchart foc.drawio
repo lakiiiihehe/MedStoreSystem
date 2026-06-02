@@ -1,0 +1,247 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36">
+  <diagram name="Page-1" id="Ey83RZhlnTKfLg8HaX0m">
+    <mxGraphModel dx="4385" dy="3188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-3" edge="1" parent="1" source="lB2_2Yl8U2xVnI3DABzg-1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="lB2_2Yl8U2xVnI3DABzg-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Start" vertex="1">
+          <mxGeometry height="70" width="140" x="390" y="-180" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-5" edge="1" parent="1" source="lB2_2Yl8U2xVnI3DABzg-2" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="lB2_2Yl8U2xVnI3DABzg-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-2" parent="1" style="whiteSpace=wrap;html=1;" value="Create an empty disctionary called medicines" vertex="1">
+          <mxGeometry height="60" width="280" x="320" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-1" edge="1" parent="1" source="lB2_2Yl8U2xVnI3DABzg-4" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="lB2_2Yl8U2xVnI3DABzg-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-4" parent="1" style="whiteSpace=wrap;html=1;" value="Open the file inventory.txt in read mode and raad the file line by line using loop" vertex="1">
+          <mxGeometry height="60" width="280" x="320" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-17" edge="1" parent="1" source="lB2_2Yl8U2xVnI3DABzg-12" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="lB2_2Yl8U2xVnI3DABzg-16" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-12" parent="1" style="whiteSpace=wrap;html=1;" value="remove the newline character and split the data using comma(,)" vertex="1">
+          <mxGeometry height="60" width="280" x="320" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-10" edge="1" parent="1" source="lB2_2Yl8U2xVnI3DABzg-14" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-14" parent="1" style="whiteSpace=wrap;html=1;" value="Display the medicines in tabular format when user chooses display" vertex="1">
+          <mxGeometry height="50" width="280" x="320" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-19" edge="1" parent="1" source="lB2_2Yl8U2xVnI3DABzg-16" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="lB2_2Yl8U2xVnI3DABzg-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-16" parent="1" style="whiteSpace=wrap;html=1;" value="Extract the data and convert the numeric values into integers" vertex="1">
+          <mxGeometry height="60" width="280" x="320" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-3" edge="1" parent="1" source="lB2_2Yl8U2xVnI3DABzg-18" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="lB2_2Yl8U2xVnI3DABzg-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lB2_2Yl8U2xVnI3DABzg-18" parent="1" style="whiteSpace=wrap;html=1;" value="store the data in dictionary using medicines name as key" vertex="1">
+          <mxGeometry height="60" width="280" x="320" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-9" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Show menu options&amp;nbsp;&lt;div&gt;(Sell / Restock / Exit)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" x="320" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-11" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-12" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="480" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-14" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-12" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-12" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Take user input" vertex="1">
+          <mxGeometry height="50" width="280" x="320" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-15" edge="1" parent="1" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-77">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="630" />
+            </Array>
+            <mxPoint x="440" y="630" as="sourcePoint" />
+            <mxPoint x="840" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-17" edge="1" parent="1" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30" y="640" />
+            </Array>
+            <mxPoint x="500" y="640" as="sourcePoint" />
+            <mxPoint x="30" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-18" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-13" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-19">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-13" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Choice?" vertex="1">
+          <mxGeometry height="80" width="80" x="420" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-21" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-19" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-19" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Take supply details&lt;div&gt;(name and number of medicines)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" x="320" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-23" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-20" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-20" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Enter medicines name" vertex="1">
+          <mxGeometry height="40" width="280" x="320" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-22" parent="1" style="whiteSpace=wrap;html=1;" value="Checks if exits in inventory" vertex="1">
+          <mxGeometry height="40" width="280" x="320" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-24" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-25" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="890" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-27" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-25" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-25" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Enter unit and quantity" vertex="1">
+          <mxGeometry height="40" width="280" x="320" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-26" parent="1" style="whiteSpace=wrap;html=1;" value="If tablet, cost = quantity x tablet rate&lt;div&gt;If strip, cost = quantity x strip rate&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" x="320" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-30" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-31" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="1040" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-31" parent="1" style="whiteSpace=wrap;html=1;" value="Increasestock by quantity" vertex="1">
+          <mxGeometry height="50" width="280" x="320" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-32" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-33" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="1120" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-33" parent="1" style="whiteSpace=wrap;html=1;" value="Add cost to total&lt;div&gt;restock amount&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" x="320" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-34" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-35" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="1200" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-83" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-35" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-82" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-35" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Generate and display&lt;div&gt;restock invoices&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="280" x="320" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-52" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-53" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-55" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-53" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Take customer details&lt;div&gt;(name and number of medicines)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" x="-110" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-54" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-55" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-55" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Enter medicines name" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-56" parent="1" style="whiteSpace=wrap;html=1;" value="Checks if exits in inventory" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-57" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-59" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="900" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-58" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-59" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-60" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-59" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="Enter unit(tablet or strip) and quantity" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-60" parent="1" style="whiteSpace=wrap;html=1;" value="If tablet, price= quantity x tablet rate&lt;div&gt;If strip, price= quantity x strip rate&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" x="-110" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-61" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-62" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="1050" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-62" parent="1" style="whiteSpace=wrap;html=1;" value="If strip and quantity &amp;gt;= 2, discount = 5% of price,&lt;div&gt;otherwise 0&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" x="-110" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-63" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-64" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="1130" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-68" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-64" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-67" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-64" parent="1" style="whiteSpace=wrap;html=1;" value="Calculate total = price - discount" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-70" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-67" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-69" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-67" parent="1" style="whiteSpace=wrap;html=1;" value="Check stock availability&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(stock&amp;gt;= quantity)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-72" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-69" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-71" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-69" parent="1" style="whiteSpace=wrap;html=1;" value="If available, reduce stock by quantity" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="1300" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-71" parent="1" style="whiteSpace=wrap;html=1;" value="add item total to grand total&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="1370" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-73" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-74" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="1410" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-74" parent="1" style="whiteSpace=wrap;html=1;" value="Add item to bill&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="1440" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-75" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-76" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="1480" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-84" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-76" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-82">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30" y="1775" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-76" parent="1" style="whiteSpace=wrap;html=1;" value="Generate and display sales invoice&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="280" x="-110" y="1510" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-85" edge="1" parent="1" source="DXdlm-bXF_jPOcKi7-Hk-77" style="edgeStyle=none;curved=0;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="DXdlm-bXF_jPOcKi7-Hk-82">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="1775" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-77" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Save updated medicine data back to&lt;div&gt;file&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="240" x="720" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="DXdlm-bXF_jPOcKi7-Hk-82" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Stop" vertex="1">
+          <mxGeometry height="70" width="160" x="380" y="1740" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

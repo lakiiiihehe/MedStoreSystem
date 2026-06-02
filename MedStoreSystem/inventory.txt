@@ -1,0 +1,15 @@
+Paracetamol 500mg,Lomus,1186,5,45,10
+Cetirizine 10mg,Quest,800,4,35,12
+Amoxicillin 500mg,Nepal Remedies,785,12,110,15
+Pantoprazole 40mg,Deurali Janta,600,7,60,8
+ORS Sachet,Time Pharma,276,20,180,12
+Ibuprofen 400mg,Medicare,700,6,55,10
+Vitamin C 500mg,Wellness,950,3,28,10
+Azithromycin 250mg,Asian Pharma,430,15,140,10
+Cough Syrup,HealCare,250,80,750,10
+Metformin 500mg,LifeMed,670,8,70,10
+Aspirin 75mg,Prime Pharma,540,5,48,12
+Calcium Tablet,HealthPlus,720,4,38,10
+Dolo 650mg,Curex,880,6,55,10
+Zinc Tablet,NovaMed,560,5,45,10
+Antacid Syrup,GoodLife,300,90,850,10
